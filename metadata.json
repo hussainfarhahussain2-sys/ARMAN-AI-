@@ -1,0 +1,6 @@
+{
+  "name": "ARMAN AI",
+  "description": "Fast futuristic bilingual (Urdu & English) personal AI assistant with live camera video calls, gallery/file upload, Read Aloud speech, and unique futuristic emoji style.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
